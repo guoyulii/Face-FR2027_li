@@ -1,0 +1,18 @@
+data_dir: ../aligned/input
+noise_path: ../aligned/noises.pt
+inverted_image_path: ../aligned/inverted
+latent_path: ../aligned/latents.pt
+checkpoint_dir: ../aligned/checkpoints
+output_dir: ../lfw_run/output
+num_steps: 450
+gt_lr: 0.0005
+num_aug: 1
+source_text: face
+makeup_prompt: natural makeup
+steps: 60
+noise_optimize: true
+margin: 0
+lambda_lat: 0.02
+lambda_clip: 0.3
+lambda_adv: 1
+lambda_queue: 1.2

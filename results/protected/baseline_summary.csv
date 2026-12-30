@@ -1,0 +1,6 @@
+model,n,static_macro,static_micro,dynamic_macro,dynamic_micro
+MagFace100,72,0.00975609756097561,0.027777777777777776,0.2,0.5694444444444444
+MagFace18,72,0.0,0.0,0.0,0.0
+MobileFace,72,0.0,0.0,0.0,0.0
+VGGFace,72,0.0,0.0,0.0,0.0
+WebFace,72,0.0,0.0,0.0,0.0

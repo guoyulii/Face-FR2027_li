@@ -1,0 +1,12 @@
+-r requirements.txt
+facenet-pytorch==2.5.2
+lpips==0.1.4
+scikit-image
+opencv-python<4.12
+ninja
+tqdm
+termcolor
+ftfy
+regex
+pyyaml
+matplotlib

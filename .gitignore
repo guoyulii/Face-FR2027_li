@@ -1,0 +1,16 @@
+# Only publish reviewed code, documentation and summary tables.
+*
+!/.gitignore
+!/*.md
+!/*.py
+!/requirements*.txt
+!/config.yaml
+!/afr/
+!/afr/*.py
+!/afr/*.md
+!/results/
+!/results/LFW.md
+!/results/clean/
+!/results/protected/
+!/results/*/baseline_summary.csv
+!/results/*/pairs_summary.csv
